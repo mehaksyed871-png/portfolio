@@ -1,47 +1,38 @@
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
 }
-
 body {
     font-family: Arial, sans-serif;
     background: #0b1120;
     color: white;
 }
-
 header {
     background: #111c32;
     padding: 20px 7%;
 }
-
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-
 nav h2 {
     color: #00d4ff;
 }
-
 nav ul {
     display: flex;
     list-style: none;
     gap: 20px;
 }
-
 nav a {
     color: white;
     text-decoration: none;
 }
-
 nav a:hover {
     color: #00d4ff;
 }
-
 .home {
     min-height: 80vh;
     display: flex;
@@ -50,26 +41,21 @@ nav a:hover {
     gap: 50px;
     padding: 60px 10%;
 }
-
 .home-content {
     max-width: 650px;
 }
-
 .home h1 {
     font-size: 55px;
     color: #00d4ff;
     margin: 15px 0;
 }
-
 .home h2 {
     margin-bottom: 15px;
 }
-
-.home p {
+home p {
     line-height: 1.8;
     margin-bottom: 25px;
 }
-
 .btn {
     display: inline-block;
     background: #00d4ff;
@@ -78,7 +64,6 @@ nav a:hover {
     border-radius: 25px;
     text-decoration: none;
 }
-
 .profile-card {
     width: 280px;
     flex-shrink: 0;
@@ -89,7 +74,6 @@ nav a:hover {
     border-radius: 20px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
 }
-
 .profile-avatar {
     width: 150px;
     height: 150px;
@@ -105,49 +89,40 @@ nav a:hover {
     font-weight: bold;
     letter-spacing: 2px;
 }
-
 .profile-card h2 {
     margin-bottom: 8px;
 }
-
 .profile-card p {
     margin-bottom: 18px;
     color: #cbd5e1;
 }
-
 .profile-card a {
     color: #00d4ff;
     text-decoration: none;
     font-weight: bold;
 }
-
 section:not(.home) {
     padding: 60px 10%;
     text-align: center;
 }
-
 section h2 {
     color: #00d4ff;
     margin-bottom: 25px;
 }
-
 #about p {
     line-height: 2;
 }
-
 .skills {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 15px;
 }
-
 .skills span {
     background: #172943;
     padding: 15px 25px;
     border-radius: 10px;
 }
-
 .card {
     background: #172943;
     padding: 25px;
@@ -156,41 +131,33 @@ section h2 {
     border-radius: 12px;
     line-height: 1.8;
 }
-
 .card h3 {
     color: #00d4ff;
 }
-
 .card a, #contact a {
     color: #00d4ff;
 }
-
 footer {
     text-align: center;
     padding: 20px;
     background: #111c32;
 }
-
 @media(max-width: 700px) {
     nav {
         flex-direction: column;
         gap: 20px;
     }
-
     nav ul {
         flex-wrap: wrap;
         justify-content: center;
     }
-
     .home h1 {
         font-size: 40px;
     }
-
     .home {
         flex-direction: column;
         text-align: center;
     }
-
     .profile-card {
         width: 100%;
         max-width: 280px;
